@@ -1,0 +1,22 @@
+/* Soldier Evolution 3D: one style file, no external fonts, no scripts */
+:root{--bg:#f6f7fa;--card:#fff;--text:#1d2433;--soft:#55607a;--line:#d5dae3;--link:#1f5fbf;--mark:#ffe08a;--marktext:#1d2433;--note:#eaf1fc}
+@media(prefers-color-scheme:dark){:root{--bg:#12161f;--card:#1a202c;--text:#e6e9f0;--soft:#a9b3c7;--line:#333b4b;--link:#8db8ff;--mark:#6b5200;--marktext:#fff;--note:#1b2740}}
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;color:var(--text);background:var(--bg);overflow-wrap:break-word}
+.wrap{max-width:46rem;margin:0 auto;padding:1rem 1.25rem}
+header{border-bottom:1px solid var(--line);background:var(--card)}
+header p{margin:0;font-weight:700}
+nav{display:flex;flex-wrap:wrap;gap:0 1.1rem}
+nav a,.lang a{display:inline-block;padding:.6rem 0}
+nav a[aria-current]{color:var(--text);font-weight:700;text-decoration:none}
+a{color:var(--link)}
+h1{font-size:1.7rem;line-height:1.25;margin:1.2rem 0 .6rem}
+h2{font-size:1.2rem;line-height:1.35;margin:2rem 0 .4rem}
+mark{background:var(--mark);color:var(--marktext);padding:0 .2em;border-radius:3px}
+.note{background:var(--note);border-left:4px solid var(--link);padding:.7rem 1rem;margin:1rem 0}
+.table{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+ul{padding-left:1.3rem}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:.9rem;margin-top:2.5rem}
